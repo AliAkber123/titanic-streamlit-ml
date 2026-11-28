@@ -1,0 +1,38 @@
+{
+  "algorithm": "LogisticRegression",
+  "python_version": "3.14.5",
+  "package_versions": {
+    "scikit-learn": "1.8.0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "joblib": "1.5.3"
+  },
+  "trained_at_utc": "2026-11-28T17:37:29.955772+00:00",
+  "feature_columns": [
+    "Pclass",
+    "Sex",
+    "Age",
+    "SibSp",
+    "Fare",
+    "Embarked"
+  ],
+  "total_rows": 891,
+  "train_rows": 712,
+  "validation_rows": 179,
+  "random_seed": 42,
+  "accuracy": 0.7989,
+  "precision": 0.7895,
+  "recall": 0.6522,
+  "f1": 0.7143,
+  "roc_auc": 0.846,
+  "confusion_matrix": [
+    [
+      98,
+      12
+    ],
+    [
+      24,
+      45
+    ]
+  ]
+}

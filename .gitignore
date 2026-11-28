@@ -1,0 +1,21 @@
+# Local environments and secrets
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Python/editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+
+# Kaggle data is intentionally NOT packaged/pushed to GitHub.
+data/*.csv
+*.zip
+
+# NOTE: DO NOT ignore artifacts/model_pipeline.joblib or artifacts/metrics.json.
+# Those two small outputs MUST be committed before cloud deployment.
